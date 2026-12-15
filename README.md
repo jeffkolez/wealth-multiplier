@@ -57,12 +57,7 @@ claude plugin marketplace add jeffkolez/naval-wealth-review
 claude plugin install naval-wealth-review@jeffkolez
 ```
 
-Or copy the skill in by hand:
-
-```bash
-git clone https://github.com/jeffkolez/naval-wealth-review
-cp -r naval-wealth-review/skills/naval-wealth-review ~/.claude/skills/
-```
+Or copy the `skills/naval-wealth-review/` folder from this repo into `~/.claude/skills/`.
 
 ### Other agents
 
