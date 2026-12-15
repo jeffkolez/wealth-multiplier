@@ -7,9 +7,12 @@
   },
   "plugins": [
     {
-      "name": "naval-wealth-review",
+      "name": "wealth-multiplier",
       "source": "./",
       "description": "Stress-test a business or idea against Naval Ravikant's How to Get Rich, with review and coaching modes."
     }
-  ]
+  ],
+  "renames": {
+    "naval-wealth-review": "wealth-multiplier"
+  }
 }

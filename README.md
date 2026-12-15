@@ -1,10 +1,10 @@
-# Naval Wealth Review
+# Wealth Multiplier
 
 An [Agent Skill](https://agentskills.io) that runs a business, an offer or a half-formed idea through Naval Ravikant's [How to Get Rich](https://nav.al/rich). It either validates the idea or tells you exactly what to change. Coach mode works the idea out of you, one question at a time.
 
 ## How it works
 
-Naval's model multiplies: specific knowledge × leverage × judgment × accountability × value to society, compounded over time. A zero anywhere zeroes the lot. So the skill doesn't average scores. It rates eight lenses from 0 to 3, finds the smallest multiplier, and starts every fix there.
+Ravikant's model multiplies: specific knowledge × leverage × judgment × accountability × value to society, compounded over time. A zero anywhere zeroes the lot. So the skill doesn't average scores. It rates eight lenses from 0 to 3, finds the smallest multiplier, and starts every fix there.
 
 1. Wealth or wages
 2. Demand: something people want and can't yet get
@@ -15,7 +15,7 @@ Naval's model multiplies: specific knowledge × leverage × judgment × accounta
 7. Authenticity and competition
 8. Compounding and long-term games
 
-Every review opens with Naval's own three-part test. Is it authentic to you? What scales it? Who owns the upside?
+Every review opens with Ravikant's own three-part test. Is it authentic to you? What scales it? Who owns the upside?
 
 | Verdict | Meaning |
 |---|---|
@@ -43,7 +43,7 @@ See [examples/review.md](examples/review.md) and [examples/coaching.md](examples
 
 ### Claude (web and desktop)
 
-1. Download `naval-wealth-review.zip` from the [latest release](https://github.com/jeffkolez/naval-wealth-review/releases/latest).
+1. Download `wealth-multiplier.zip` from the [latest release](https://github.com/jeffkolez/wealth-multiplier/releases/latest).
 2. In Claude, open **Customize > Skills** and upload the zip.
 
 On Team and Enterprise plans, an owner has to enable skills for the organization first.
@@ -53,15 +53,15 @@ On Team and Enterprise plans, an owner has to enable skills for the organization
 Install it as a plugin:
 
 ```bash
-claude plugin marketplace add jeffkolez/naval-wealth-review
-claude plugin install naval-wealth-review@jeffkolez
+claude plugin marketplace add jeffkolez/wealth-multiplier
+claude plugin install wealth-multiplier@jeffkolez
 ```
 
-Or copy the `skills/naval-wealth-review/` folder from this repo into `~/.claude/skills/`.
+Or copy the `skills/wealth-multiplier/` folder from this repo into `~/.claude/skills/`.
 
 ### Other agents
 
-The skill follows the [Agent Skills specification](https://agentskills.io/specification). Any compatible agent can load `skills/naval-wealth-review/`.
+The skill follows the [Agent Skills specification](https://agentskills.io/specification). Any compatible agent can load `skills/wealth-multiplier/`.
 
 ## Usage
 
@@ -80,13 +80,13 @@ Describe the idea. You don't need to name the skill.
   marketplace.json      # lets Claude Code install from this repo
   plugin.json           # plugin metadata and version
 skills/
-  naval-wealth-review/
+  wealth-multiplier/
     SKILL.md            # the skill
 examples/               # sample review and coaching session
 .github/workflows/      # attaches the zip to each tagged release
 ```
 
-Don't install this skill into its own repo with the skills.sh CLI. It replaces `skills/naval-wealth-review/` with a symlink, which breaks the plugin.
+Don't install this skill into its own repo with the skills.sh CLI. It replaces `skills/wealth-multiplier/` with a symlink, which breaks the plugin.
 
 ## Releasing
 
@@ -98,7 +98,7 @@ Don't install this skill into its own repo with the skills.sh CLI. It replaces `
    git push --tags
    ```
 
-The workflow builds the zip and attaches it to the release. To build it locally, run `cd skills && zip -r ../naval-wealth-review.zip naval-wealth-review`.
+The workflow builds the zip and attaches it to the release. To build it locally, run `cd skills && zip -r ../wealth-multiplier.zip wealth-multiplier`.
 
 ## Credits
 

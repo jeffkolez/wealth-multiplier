@@ -1,10 +1,10 @@
 ---
-name: naval-wealth-review
-description: "Stress-test a business or idea with Naval's How to Get Rich: scores leverage, specific knowledge, accountability and demand, then validates or ranks fixes. Has a coaching mode."
+name: wealth-multiplier
+description: "Stress-test a business or idea with Naval Ravikant's How to Get Rich: scores leverage, specific knowledge, accountability and demand, then validates or ranks fixes. Has a coaching mode."
 license: MIT
 ---
 
-# Naval wealth review
+# Wealth Multiplier
 
 Run a business, offer, side project or half-formed idea through the framework in Naval Ravikant's "How to Get Rich" (nav.al/rich). Two modes. **Review** grades the idea and either validates it or pushes specific refinements. **Coach** works the idea out of the person through questions.
 
