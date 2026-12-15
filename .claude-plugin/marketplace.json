@@ -1,0 +1,15 @@
+{
+  "name": "jeffkolez",
+  "description": "Skills by Jeff Kolez",
+  "owner": {
+    "name": "Jeff Kolez",
+    "url": "https://jeffkolez.com"
+  },
+  "plugins": [
+    {
+      "name": "naval-wealth-review",
+      "source": "./",
+      "description": "Stress-test a business or idea against Naval Ravikant's How to Get Rich, with review and coaching modes."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "naval-wealth-review",
+  "displayName": "Naval Wealth Review",
+  "version": "1.0.0",
+  "description": "Stress-test a business or idea against Naval Ravikant's How to Get Rich. Review mode scores it and ranks fixes; coach mode draws the idea out one question at a time.",
+  "author": {
+    "name": "Jeff Kolez",
+    "url": "https://jeffkolez.com"
+  },
+  "homepage": "https://github.com/jeffkolez/naval-wealth-review",
+  "repository": "https://github.com/jeffkolez/naval-wealth-review",
+  "license": "MIT",
+  "keywords": ["business", "strategy", "naval", "leverage", "coaching", "validation"]
+}
