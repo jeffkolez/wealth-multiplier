@@ -1,7 +1,7 @@
 dist/
 .DS_Store
 
-# local installs from npx skills add
+# local skill installs
 .agents/
 .claude/skills/
 .grok/
