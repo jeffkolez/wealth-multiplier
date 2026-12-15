@@ -2,6 +2,12 @@
 
 An [Agent Skill](https://agentskills.io) that runs a business, an offer or a half-formed idea through Naval Ravikant's [How to Get Rich](https://nav.al/rich). It either validates the idea or tells you exactly what to change. Coach mode works the idea out of you, one question at a time.
 
+```bash
+npx skills add jeffkolez/naval-wealth-review
+```
+
+Other ways to install are [below](#install).
+
 ## How it works
 
 Naval's model multiplies: specific knowledge × leverage × judgment × accountability × value to society, compounded over time. A zero anywhere zeroes the lot. So the skill doesn't average scores. It rates eight lenses from 0 to 3, finds the smallest multiplier, and starts every fix there.
@@ -66,7 +72,13 @@ cp -r naval-wealth-review/skills/naval-wealth-review ~/.claude/skills/
 
 ### Other agents
 
-The skill follows the [Agent Skills specification](https://agentskills.io/specification). Any compatible agent can load `skills/naval-wealth-review/`.
+Install with [skills.sh](https://skills.sh):
+
+```bash
+npx skills add jeffkolez/naval-wealth-review
+```
+
+The skill follows the [Agent Skills specification](https://agentskills.io/specification), so any compatible agent can also load `skills/naval-wealth-review/` directly.
 
 ## Usage
 
@@ -82,6 +94,7 @@ Describe the idea. You don't need to name the skill.
 
 ```
 .claude-plugin/
+  icon.png              # listing icon
   marketplace.json      # lets Claude Code install from this repo
   plugin.json           # plugin metadata and version
 skills/
@@ -91,6 +104,8 @@ examples/               # sample review and coaching session
 scripts/package.sh      # builds the zip for claude.ai
 .github/workflows/      # attaches the zip to each tagged release
 ```
+
+Don't run `npx skills add` inside this repo. It replaces `skills/naval-wealth-review/` with a symlink, which breaks the plugin.
 
 ## Releasing
 

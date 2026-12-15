@@ -1,2 +1,8 @@
 dist/
 .DS_Store
+
+# local installs from npx skills add
+.agents/
+.claude/skills/
+.grok/
+skills-lock.json
